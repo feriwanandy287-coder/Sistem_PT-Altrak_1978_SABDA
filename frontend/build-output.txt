@@ -1,0 +1,44 @@
+﻿
+> system-sabda-web@1.0.0 build
+> node scripts/validate-cpanel-env.mjs && next build && next export
+
+[deploy:cpanel] NEXT_PUBLIC_API_URL aktif dari process.env -> http://localhost:8080
+  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+node.exe : Failed to compile.
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Failed to compile.:String) [], RemoteE 
+   xception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+./src/features/customer-profile/pages/CustomerProfileDetailPage.tsx
+Error: 
+  [31mx[0m Unexpected token `div`. Expected jsx identifier
+     ,-[[36;1;4mC:\Users\asus6\Downloads\System-PT.Altrak1978-Div.Spareparts\fronte
+nd\src\features\customer-profile\pages\CustomerProfileDetailPage.tsx[0m:374:1]
+ [2m374[0m |   };
+ [2m375[0m | 
+ [2m376[0m |   return (
+ [2m377[0m |     <div className={`min-h-screen flex relative font-inter 
+overflow-hidden print:overflow-visible print:bg-white transition-colors 
+duration-500 ${theme === "dark" ? "bg-[#020617] text-white" : "bg-slate-50 
+text-slate-900"
+     : [31;1m     ^^^[0m
+ [2m378[0m |       }`}>
+ [2m379[0m |       <div className="print:hidden z-[60]">
+ [2m380[0m |         <Sidebar />
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/features/customer-profile/pages/CustomerProfileDetailPage.tsx
+./src/app/customer-profile/detail/page.tsx
+
+
+> Build failed because of webpack errors

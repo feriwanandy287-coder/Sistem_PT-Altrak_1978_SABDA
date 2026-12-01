@@ -1,0 +1,146 @@
+{{ template "header" . }}
+
+<h2 class="text-center" style="text-decoration: underline;">{{ if .Header.Title }}{{ .Header.Title }}{{ else }}INTERNAL SERVICE REQUISITION{{ end }}</h2>
+
+<table style="border: none; margin-top: 15px; width: 100%;">
+    <tr>
+        <td style="width: 15%; border: none; font-weight: bold;">To</td>
+        <td style="width: 35%; border: none;">: {{ .SR.To }}</td>
+        <td style="width: 15%; border: none; font-weight: bold;">Ref</td>
+        <td style="width: 35%; border: none;">: {{ .SR.Ref }}</td>
+    </tr>
+    <tr>
+        <td style="border: none; font-weight: bold;">From</td>
+        <td style="border: none;">: {{ .SR.From }}</td>
+        <td style="border: none; font-weight: bold;">Date</td>
+        <td style="border: none;">: {{ .DateStr }}</td>
+    </tr>
+    <tr>
+        <td style="border: none; font-weight: bold;">Customer</td>
+        <td colspan="3" style="border: none;">: {{ .SR.Customer }}</td>
+    </tr>
+    <tr>
+        <td style="border: none; font-weight: bold;">Charge To</td>
+        <td colspan="3" style="border: none;">: {{ .SR.ChargeTo }}</td>
+    </tr>
+</table>
+
+<hr style="border: 0; border-top: 1px solid #ccc; margin-top: 5px; margin-bottom: 20px;">
+
+<div style="margin-bottom: 20px;">
+    <strong>Description / Problem:</strong>
+    <p>{{ .SR.Description }}</p>
+</div>
+
+{{ if .SR.Equipments }}
+<div>
+    <table style="width: 100%;">
+        <thead>
+            <tr>
+                <th style="width: 5%;">No</th>
+                <th style="width: 25%;">Brand</th>
+                <th style="width: 20%;">Model</th>
+                <th style="width: 20%;">P/N (MHP)</th>
+                <th style="width: 20%;">S/N</th>
+                <th style="width: 10%;">Qty</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{ range $idx, $eq := .SR.Equipments }}
+            <tr>
+                <td class="text-center">{{ add $idx 1 }}</td>
+                <td>{{ $eq.Brand }}</td>
+                <td>{{ $eq.Model }}</td>
+                <td>{{ $eq.MHPNo }}</td>
+                <td>{{ $eq.SerialNumber }}</td>
+                <td class="text-center">{{ $eq.Qty }}</td>
+            </tr>
+            {{ end }}
+        </tbody>
+    </table>
+</div>
+{{ end }}
+
+{{ if .SR2 }}
+<div style="margin-top: 20px;">
+    <table style="width: 100%;">
+        <thead>
+            <tr>
+                <th style="width: 5%;">No</th>
+                <th style="width: 25%;">Brand</th>
+                <th style="width: 20%;">Model</th>
+                <th style="width: 20%;">P/N (MHP)</th>
+                <th style="width: 20%;">S/N</th>
+                <th style="width: 10%;">Qty</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{ range $idx, $eq := .SR2.Equipments }}
+            <tr>
+                <td class="text-center">{{ add $idx 1 }}</td>
+                <td>{{ $eq.Brand }}</td>
+                <td>{{ $eq.Model }}</td>
+                <td>{{ $eq.MHPNo }}</td>
+                <td>{{ $eq.SerialNumber }}</td>
+                <td class="text-center">{{ $eq.Qty }}</td>
+            </tr>
+            {{ end }}
+        </tbody>
+    </table>
+</div>
+{{ end }}
+
+{{ if .SR.Checklist }}
+<div style="margin-top: 20px;">
+    <h4 style="margin-bottom: 8px;">Checklist & Scope of Supply</h4>
+    <table class="grid-2" style="width: 100%;">
+        <tr>
+            <td class="col-half" style="border: none; width: 50%; vertical-align: top;">
+                <strong style="font-size: 10px; text-transform: uppercase;">Type of Work:</strong>
+                <ul style="padding-left: 15px; margin-top: 5px; font-size: 10px; list-style-type: square; line-height: 1.4;">
+                    <li>Pre-Delivery Check: {{ if .SR.Checklist.PreDeliveryCheck }}Yes{{ else }}No{{ end }}</li>
+                    <li>Delivery Check: {{ if .SR.Checklist.DeliveryCheck }}Yes{{ else }}No{{ end }}</li>
+                    <li>Periodic Maintenance: {{ if .SR.Checklist.PeriodicMaintenance }}Yes{{ else }}No{{ end }}</li>
+                    <li>Repair: {{ if .SR.Checklist.Repair }}Yes{{ else }}No{{ end }}</li>
+                    <li>Assemble: {{ if .SR.Checklist.Assemble }}Yes{{ else }}No{{ end }}</li>
+                    <li>Recondition: {{ if .SR.Checklist.Recondition }}Yes{{ else }}No{{ end }}</li>
+                    <li>Training: {{ if .SR.Checklist.Training }}Yes{{ else }}No{{ end }}</li>
+                    <li>Other: {{ if .SR.Checklist.Other }}Yes{{ else }}No{{ end }}</li>
+                </ul>
+            </td>
+            <td class="col-half" style="border: none; width: 50%; vertical-align: top;">
+                <strong style="font-size: 10px; text-transform: uppercase;">Scope of Supply:</strong>
+                <ul style="padding-left: 15px; margin-top: 5px; font-size: 10px; list-style-type: square; line-height: 1.4;">
+                    <li>Unit: {{ if .SR.Checklist.Unit }}Yes{{ else }}No{{ end }}</li>
+                    <li>Panel/Cable: {{ if .SR.Checklist.PanelCabel }}Yes{{ else }}No{{ end }}</li>
+                    <li>Fuel Tank: {{ if .SR.Checklist.FuelTank }}Yes{{ else }}No{{ end }}</li>
+                    <li>Exhaust System: {{ if .SR.Checklist.ExhaustSystem }}Yes{{ else }}No{{ end }}</li>
+                    <li>Front Attachment: {{ if .SR.Checklist.FrontAttachment }}Yes{{ else }}No{{ end }}</li>
+                    <li>Rear Attachment: {{ if .SR.Checklist.RearAttachment }}Yes{{ else }}No{{ end }}</li>
+                    <li>Manuals: {{ if .SR.Checklist.Manuals }}Yes{{ else }}No{{ end }}</li>
+                    <li>Others: {{ if .SR.Checklist.Others }}Yes{{ else }}No{{ end }}</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+</div>
+{{ end }}
+
+<div style="margin-top: 40px;">
+    <table style="border: none; width: 100%;">
+        <tr>
+            <td style="border: none; width: 60%;"></td>
+            <td style="border: none; width: 40%; text-align: center;">
+                <p style="margin-bottom: 60px;">Requested / Authorized By,</p>
+                <p style="text-decoration: underline; font-weight: bold; margin-bottom: 2px;">
+                    {{ if .SR.SpvName }}{{ .SR.SpvName }}{{ else if .SR.RequestedBy }}{{ .SR.RequestedBy }}{{ else }}Martinda Taofik Akbar{{ end }}
+                </p>
+                <p style="margin: 0;">
+                    {{ if .SR.SpvPosition }}{{ .SR.SpvPosition }}{{ else }}Authorized Personnel{{ end }}
+                </p>
+            </td>
+        </tr>
+    </table>
+</div>
+
+{{ template "footer" . }}

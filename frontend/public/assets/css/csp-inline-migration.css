@@ -1,0 +1,111 @@
+/* CSP inline-style migration stylesheet. Auto-generated from interactive views. */
+
+/* === resources/views/iom/credit_limit.html === */
+.csp-cl-001 { min-height: 0; }
+.csp-cl-002 { width: 210mm; min-height: 297mm; flex-shrink: 0; font-family: 'Times New Roman', serif !important; }
+.csp-cl-003 { display: flex; align-items: center; justify-content: space-between; margin-bottom: 30px; border-bottom: 3px double #000; padding-bottom: 15px; }
+.csp-cl-004 { width: 140px; flex-shrink: 0; }
+.csp-cl-005 { width: 100px; height: auto; }
+.csp-cl-006 { flex: 1; text-align: center; }
+.csp-cl-007 { font-size: 17pt; font-weight: bold; margin: 0; color: #000 !important; text-transform: uppercase; font-family: 'Times New Roman', serif; }
+.csp-cl-008 { width: 140px; }
+.csp-cl-009 { margin-bottom: 25px; }
+.csp-cl-010 { width: 100%; border-collapse: collapse; border: 1pt solid #000; font-size: 11pt; color: #000 !important; font-family: 'Times New Roman', serif; }
+.csp-cl-011 { width: 12%; border: 1pt solid #000; padding: 6px 10px; font-style: italic; font-weight: bold; }
+.csp-cl-012 { width: 45%; border: 1pt solid #000; padding: 6px 10px; }
+.csp-cl-013 { width: 10%; border: 1pt solid #000; padding: 6px 10px; font-style: italic; font-weight: bold; }
+.csp-cl-014 { width: 33%; border: 1pt solid #000; padding: 6px 10px; }
+.csp-cl-015 { border: 1pt solid #000; padding: 6px 10px; font-style: italic; font-weight: bold; }
+.csp-cl-016 { border: 1pt solid #000; padding: 6px 10px; }
+.csp-cl-017 { border: 1pt solid #000; padding: 6px 10px; font-style: italic; font-weight: bold; vertical-align: top; }
+.csp-cl-018 { border: 1pt solid #000; padding: 6px 10px; line-height: 1.4; }
+.csp-cl-019 { border: 1pt solid #000; padding: 6px 10px; vertical-align: top; }
+.csp-cl-020 { line-height: normal; font-size: 11pt; color: #000 !important; }
+.csp-cl-021 { margin-bottom: 20px; }
+.csp-cl-022 { text-indent: 40px; text-align: justify; }
+.csp-cl-023 { margin-bottom: 10px; }
+.csp-cl-024 { width: 100%; margin-bottom: 15px; font-family: 'Times New Roman', serif; }
+.csp-cl-025 { width: 50%; }
+.csp-cl-026 { text-decoration: underline; margin-bottom: 5px; font-weight: bold; }
+.csp-cl-027 { margin-bottom: 5px; font-size: 11pt; }
+.csp-cl-028 { width: 100%; border-collapse: collapse; border: 1pt solid #000; margin-bottom: 20px; font-family: 'Times New Roman', serif; }
+.csp-cl-029 { background-color: #fff; }
+.csp-cl-030 { border: 1pt solid #000; padding: 4px; font-size: 11pt; width: 40px; }
+.csp-cl-031 { border: 1pt solid #000; padding: 4px; font-size: 11pt; }
+.csp-cl-032 { border: 1pt solid #000; padding: 4px; font-size: 11pt; width: 80px; }
+.csp-cl-033 { border: 1pt solid #000; padding: 4px; font-size: 11pt; width: 140px; }
+.csp-cl-034 { width: 100%; border-collapse: collapse; border: 1pt solid #000; margin-bottom: 30px; font-family: 'Times New Roman', serif; }
+.csp-cl-035 { display: flex; gap: 40px; margin-bottom: 30px; }
+.csp-cl-036 { flex: 1; }
+.csp-cl-037 { font-weight: bold; margin-bottom: 4px; }
+.csp-cl-038 { width: 100%; border-collapse: collapse; }
+.csp-cl-039 { font-size: 11pt; }
+.csp-cl-040 { text-align: right; padding-right: 20px; }
+.csp-cl-041 { font-weight: bold; }
+.csp-cl-042 { text-align: right; font-weight: bold; padding-right: 20px; }
+.csp-cl-043 { margin-top: 40px; color: #000 !important; font-family: 'Times New Roman', serif; }
+.csp-cl-044 { margin-bottom: 5px; }
+.csp-cl-045 { margin-bottom: 40px; }
+.csp-cl-046 { font-weight: bold; text-decoration: underline; margin-bottom: 0; font-size: 12pt; }
+.csp-cl-047 { font-weight: bold; margin-top: 0; }
+
+/* === resources/views/isf/service_requisition_create.html === */
+.csp-isf-001 { min-height: 0; }
+.csp-isf-002 { min-height: 44px; }
+.csp-isf-003 { display: table; width: 100%; margin-bottom: 25px; }
+.csp-isf-004 { display: table-cell; width: 110px; vertical-align: top; }
+.csp-isf-005 { width: 100%; height: auto; display: block; }
+.csp-isf-006 { display: table-cell; vertical-align: middle; padding-left: 20px; }
+.csp-isf-007 { border: 2pt solid #000; padding: 10px 0; box-shadow: 4pt 4pt 0px #000; text-align: center; }
+.csp-isf-008 { font-size: 19pt; font-weight: 800; margin: 0; letter-spacing: 1.5px; font-family: 'Arial Narrow', sans-serif !important; text-transform: uppercase; }
+.csp-isf-009 { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 9.5pt; font-weight: bold; }
+.csp-isf-010 { width: 60px; padding: 3px 0; }
+.csp-isf-011 { width: 15px; text-align: center; }
+.csp-isf-012 { border-bottom: 0.5pt solid #000; padding: 2px 5px; }
+.csp-isf-013 { width: 40px; }
+.csp-isf-014 { width: 90px; padding: 3px 0; }
+.csp-isf-015 { color: blue !important; }
+.csp-isf-016 { padding: 3px 0; }
+.csp-isf-017 { text-align: center; }
+.csp-isf-018 { font-size: 7.5pt; padding-top: 2px; text-decoration: underline; }
+.csp-isf-019 { border: 0.75pt solid #000; margin-bottom: 20px; }
+.csp-isf-020 { display: grid; grid-template-columns: 1fr 1fr; font-size: 8.5pt; font-weight: bold; }
+.csp-isf-021 { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 10pt; font-weight: bold; }
+.csp-isf-022 { width: 170px; padding: 6px 0; }
+.csp-isf-023 { border-bottom: 0.5pt solid #000; padding: 4px 10px; }
+.csp-isf-024 { padding: 6px 0; }
+.csp-isf-025 { padding: 6px 0; padding-top: 10px; }
+.csp-isf-026 { text-align: center; padding-top: 10px; }
+.csp-isf-027 { border-bottom: 0.5pt solid #000; padding: 4px 10px; padding-top: 10px; }
+.csp-isf-028 { background-color: #d1d5db; padding: 4px 15px; border-bottom: 0.75pt solid #000; font-weight: 800; font-size: 9pt; text-transform: uppercase; }
+.csp-isf-029 { margin-bottom: 15px; }
+.csp-isf-030 { font-weight: 800; font-size: 10pt; margin-bottom: 5px; }
+.csp-isf-031 { border: 1pt solid #000; min-height: 100px; padding: 15px; font-size: 10pt; white-space: pre-wrap; }
+.csp-isf-032 { font-size: 8.5pt; font-weight: 800; font-style: italic; color: #000; line-height: 1.4; margin-bottom: 30px; }
+.csp-isf-033 { display: table; width: 100%; margin-bottom: 40px; text-align: center; font-weight: 800; font-size: 10pt; }
+.csp-isf-034 { display: table-cell; width: 50%; }
+.csp-isf-035 { margin-bottom: 60px; }
+.csp-isf-036 { margin: 0 40px; border-bottom: 1.5pt solid #000; }
+.csp-isf-037 { margin-top: 5px; font-size: 8pt; }
+.csp-isf-038 { font-size: 8.5pt; font-weight: 800; font-family: Arial, sans-serif; }
+.csp-isf-039 { display: table; width: 100%; }
+.csp-isf-040 { display: table-row; }
+.csp-isf-041 { display: table-cell; width: 70px; }
+.csp-isf-042 { display: table-cell; width: 90px; }
+.csp-isf-043 { display: table-cell; }
+
+html.ui-transitions-disabled,
+html.ui-transitions-disabled body,
+html.ui-transitions-disabled *,
+html.ui-transitions-disabled *::before,
+html.ui-transitions-disabled *::after {
+	animation: none !important;
+	transition-property: none !important;
+	transition-duration: 0s !important;
+	transition-delay: 0s !important;
+	scroll-behavior: auto !important;
+}
+
+/* moved inline <style> blocks */
+.a4-wrapper {            background: #cbd5e1;            padding: 40px 0;            width: 100%;        }        .a4-page {            width: 210mm;            min-height: 297mm;            background: white;            padding: 15mm;            box-sizing: border-box;            position: relative;            transform-origin: top center;        }        .a4-page,        .a4-page * {            font-family: 'Times New Roman', Times, serif !important;            color: #000 !important;        }        @media print {            body * {                visibility: hidden !important;            }            #preview-container,            #printArea,            #printArea * {                visibility: visible !important;            }            .a4-wrapper {                padding: 0 !important;                background: white !important;            }            #printArea {                position: absolute !important;                left: 0 !important;                top: 0 !important;                width: 210mm !important;                height: 297mm !important;                margin: 0 !important;                padding: 15mm !important;                box-shadow: none !important;                border: none !important;                transform: none !important;            }            .no-print {                display: none !important;            }        }
+

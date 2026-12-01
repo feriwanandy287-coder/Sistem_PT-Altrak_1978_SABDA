@@ -1,0 +1,117 @@
+{{ define "header" }}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ .DocumentHeaderTitle }}</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background: white;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 5px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f4f4f4;
+            font-weight: bold;
+        }
+        .header-table {
+            border: none;
+            margin-bottom: 20px;
+        }
+        .header-table td {
+            border: none;
+            padding: 0;
+        }
+        .logo {
+            width: 120px;
+            height: auto;
+        }
+        .company-info {
+            text-align: center;
+        }
+        .company-name {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 0;
+            color: #111;
+        }
+        .branch-name {
+            font-size: 12px;
+            margin: 2px 0;
+        }
+        .doc-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+        .text-center { text-align: center; }
+        .text-right { text-align: right; }
+        .text-left { text-align: left; }
+        .font-bold { font-weight: bold; }
+        .mt-4 { margin-top: 20px; }
+        .mb-2 { margin-bottom: 10px; }
+        .bg-gray { background-color: #f9fafb; }
+        
+        .meta-info {
+            font-size: 9px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+        
+        /* Utility for grid / layout */
+        .grid-2 {
+            display: table;
+            width: 100%;
+        }
+        .col-half {
+            display: table-cell;
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <table class="header-table">
+        <tr>
+            <td style="width: 20%;">
+                {{ if .LogoBase64 }}
+                <img src="{{ .LogoBase64 }}" class="logo" alt="Logo">
+                {{ end }}
+            </td>
+            <td style="width: 60%;" class="company-info">
+                <h1 class="company-name">{{ .CompanyName }}</h1>
+                <p class="branch-name">Branch: {{ .BranchName }}</p>
+                <div class="doc-title">{{ .DocumentHeaderTitle }}</div>
+            </td>
+            <td style="width: 20%;" class="text-right">
+                <div style="font-size: 9px; color: #888;">
+                    Printed: {{ .GeneratedAt }}
+                </div>
+            </td>
+        </tr>
+    </table>
+    <hr style="border: 0; border-top: 2px solid #222; margin-bottom: 15px;">
+{{ end }}
+
+{{ define "footer" }}
+</body>
+</html>
+{{ end }}

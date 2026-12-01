@@ -1,0 +1,71 @@
+# ============================================================
+# .gitignore — SABDA (Sistem Administrasi Banjarmasin Data Application)
+# ============================================================
+
+# ── Credentials & Environment ────────────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+*.env
+
+# ── Go Build Artifacts ────────────────────────────────────────
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+server
+system-sabda
+system-sabda.exe
+server_linux_amd64
+tmp_bin
+
+# ── Go Test & Cache ──────────────────────────────────────────
+*.test
+*.out
+/tmp/
+/vendor/
+
+# ── Database Files (SQLite) ──────────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ── Backup Files ─────────────────────────────────────────────
+/backups/
+*.sql.gz
+*.sql.bz2
+
+# ── Next.js Build Output ──────────────────────────────────────
+/frontend/.next/
+/frontend/out/
+/frontend/node_modules/
+
+# ── Next.js Build Info ──────────────────────────────────────
+/frontend/tsconfig.tsbuildinfo
+/frontend/.eslintcache
+
+# ── OS & Editor Files ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Docker ──────────────────────────────────────────────────
+.dockerignore
+
+# ── SSL Certificates ─────────────────────────────────────────
+nginx/ssl/*.crt
+nginx/ssl/*.key
+nginx/ssl/*.pem
